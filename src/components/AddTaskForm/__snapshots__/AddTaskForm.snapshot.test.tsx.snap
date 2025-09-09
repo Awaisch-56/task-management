@@ -1,0 +1,109 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AddTaskForm Snapshot renders default form 1`] = `
+<DocumentFragment>
+  <form
+    aria-label="add-task-form"
+    class="form"
+  >
+    <input
+      aria-label="title-input"
+      class="input"
+      placeholder="Title"
+      value=""
+    />
+    <textarea
+      aria-label="description-input"
+      class="input"
+      placeholder="Description"
+    />
+    <select
+      aria-label="priority-select"
+    >
+      <option
+        value="High"
+      >
+        High
+      </option>
+      <option
+        value="Medium"
+      >
+        Medium
+      </option>
+      <option
+        value="Low"
+      >
+        Low
+      </option>
+    </select>
+    <div
+      class="actions"
+    >
+      <button
+        type="submit"
+      >
+        Add Task
+      </button>
+      <button
+        type="button"
+      >
+        Clear
+      </button>
+    </div>
+  </form>
+</DocumentFragment>
+`;
+
+exports[`AddTaskForm Snapshot renders with error message 1`] = `
+<DocumentFragment>
+  <form
+    aria-label="add-task-form"
+    class="form"
+  >
+    <input
+      aria-label="title-input"
+      class="input"
+      placeholder="Title"
+      value=""
+    />
+    <textarea
+      aria-label="description-input"
+      class="input"
+      placeholder="Description"
+    />
+    <select
+      aria-label="priority-select"
+    >
+      <option
+        value="High"
+      >
+        High
+      </option>
+      <option
+        value="Medium"
+      >
+        Medium
+      </option>
+      <option
+        value="Low"
+      >
+        Low
+      </option>
+    </select>
+    <div
+      class="actions"
+    >
+      <button
+        type="submit"
+      >
+        Add Task
+      </button>
+      <button
+        type="button"
+      >
+        Clear
+      </button>
+    </div>
+  </form>
+</DocumentFragment>
+`;

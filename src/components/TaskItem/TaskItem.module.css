@@ -1,0 +1,258 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.taskListContainer {
+  flex: 1;
+  border-radius: 12px;
+  background: #f9fafb;
+  padding: 16px;
+  overflow-y: auto;
+  max-height: 30vh; 
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.taskListContainer::-webkit-scrollbar {
+  width: 8px;
+}
+.taskListContainer::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+.taskListContainer::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 6px 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: border 0.2s ease;
+}
+
+.searchBox:focus-within {
+  border: 1px solid #1976d2; 
+  box-shadow: 0 3px 8px rgba(25,118,210,0.2);
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  padding: 6px 8px;
+  background: transparent;
+  color: #333;
+}
+
+.clearButton {
+  background: #e53935;
+  border: none;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.clearButton:hover {
+  background: #d32f2f;
+}
+
+.clearButton:active {
+  transform: scale(0.95);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.content {
+  color: #333;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0 0 8px 0;
+  color: #212121;
+}
+
+.title small {
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: #757575;
+}
+
+.controls button {
+  cursor: pointer;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.controls button:active {
+  transform: scale(0.96);
+}
+
+button[aria-label="toggle-status"] {
+  background: #1976d2;
+  color: white;
+}
+button[aria-label="toggle-status"]:hover {
+  background: #1565c0;
+}
+
+button[aria-label="edit-task"] {
+  background: #ffb300;
+  color: white;
+}
+button[aria-label="edit-task"]:hover {
+  background: #ffa000;
+}
+
+button[aria-label="delete-task"] {
+  background: #e53935;
+  color: white;
+}
+button[aria-label="delete-task"]:hover {
+  background: #d32f2f;
+}
+
+.priorityHigh {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #fdecea;
+  color: #c62828;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.priorityMedium {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #fff8e1;
+  color: #f57f17;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.priorityLow {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.noData {
+  text-align: center;
+  font-size: 16px;
+  color: #888;
+  margin-top: 20px;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.modal h3 {
+  margin-bottom: 12px;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal input,
+.modal textarea,
+.modal select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.saveBtn {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: #f5f5f5;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}

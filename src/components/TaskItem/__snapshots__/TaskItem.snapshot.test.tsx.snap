@@ -1,0 +1,311 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TaskList Snapshot renders empty state 1`] = `
+<DocumentFragment>
+  <div
+    class="wrapper"
+  >
+    <div
+      class="controls"
+    >
+      <label>
+        Filter: 
+        <select>
+          <option
+            value="All"
+          >
+            All
+          </option>
+          <option
+            value="Pending"
+          >
+            Pending
+          </option>
+          <option
+            value="In Progress"
+          >
+            In Progress
+          </option>
+          <option
+            value="Completed"
+          >
+            Completed
+          </option>
+        </select>
+      </label>
+      <label
+        style="margin-left: 12px;"
+      >
+        Sort by: 
+        <select>
+          <option
+            value="date"
+          >
+            Creation Date
+          </option>
+          <option
+            value="priority"
+          >
+            Priority
+          </option>
+        </select>
+      </label>
+      <div
+        class="searchBox"
+      >
+        <input
+          class="searchInput"
+          placeholder="Search tasks..."
+          type="text"
+          value=""
+        />
+      </div>
+    </div>
+    <div
+      class="taskListContainer"
+    >
+      <p
+        class="noData"
+      >
+        No data found.
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`TaskList Snapshot renders with filtered tasks 1`] = `
+<DocumentFragment>
+  <div
+    class="wrapper"
+  >
+    <div
+      class="controls"
+    >
+      <label>
+        Filter: 
+        <select>
+          <option
+            value="All"
+          >
+            All
+          </option>
+          <option
+            value="Pending"
+          >
+            Pending
+          </option>
+          <option
+            value="In Progress"
+          >
+            In Progress
+          </option>
+          <option
+            value="Completed"
+          >
+            Completed
+          </option>
+        </select>
+      </label>
+      <label
+        style="margin-left: 12px;"
+      >
+        Sort by: 
+        <select>
+          <option
+            value="date"
+          >
+            Creation Date
+          </option>
+          <option
+            value="priority"
+          >
+            Priority
+          </option>
+        </select>
+      </label>
+      <div
+        class="searchBox"
+      >
+        <input
+          class="searchInput"
+          placeholder="Search tasks..."
+          type="text"
+          value=""
+        />
+      </div>
+    </div>
+    <div
+      class="taskListContainer"
+    >
+      <div
+        class="container"
+        data-testid="task-item"
+      >
+        <div
+          class="content"
+        >
+          <h4
+            class="title"
+          >
+            Test Task 
+            <small>
+              (Pending)
+            </small>
+          </h4>
+          <div>
+            Test Description
+          </div>
+          <div
+            class="priorityHigh"
+            data-testid="priority"
+            style="margin-top: 6px;"
+          >
+            High
+          </div>
+        </div>
+        <div
+          class="controls"
+        >
+          <button
+            aria-label="toggle-status"
+            class="button"
+          >
+            Complete
+          </button>
+          <button
+            aria-label="edit-task"
+            class="button"
+          >
+            Edit
+          </button>
+          <button
+            aria-label="delete-task"
+            class="button"
+          >
+            Delete
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`TaskList Snapshot renders with tasks 1`] = `
+<DocumentFragment>
+  <div
+    class="wrapper"
+  >
+    <div
+      class="controls"
+    >
+      <label>
+        Filter: 
+        <select>
+          <option
+            value="All"
+          >
+            All
+          </option>
+          <option
+            value="Pending"
+          >
+            Pending
+          </option>
+          <option
+            value="In Progress"
+          >
+            In Progress
+          </option>
+          <option
+            value="Completed"
+          >
+            Completed
+          </option>
+        </select>
+      </label>
+      <label
+        style="margin-left: 12px;"
+      >
+        Sort by: 
+        <select>
+          <option
+            value="date"
+          >
+            Creation Date
+          </option>
+          <option
+            value="priority"
+          >
+            Priority
+          </option>
+        </select>
+      </label>
+      <div
+        class="searchBox"
+      >
+        <input
+          class="searchInput"
+          placeholder="Search tasks..."
+          type="text"
+          value=""
+        />
+      </div>
+    </div>
+    <div
+      class="taskListContainer"
+    >
+      <div
+        class="container"
+        data-testid="task-item"
+      >
+        <div
+          class="content"
+        >
+          <h4
+            class="title"
+          >
+            Test Task 
+            <small>
+              (Pending)
+            </small>
+          </h4>
+          <div>
+            Test Description
+          </div>
+          <div
+            class="priorityHigh"
+            data-testid="priority"
+            style="margin-top: 6px;"
+          >
+            High
+          </div>
+        </div>
+        <div
+          class="controls"
+        >
+          <button
+            aria-label="toggle-status"
+            class="button"
+          >
+            Complete
+          </button>
+          <button
+            aria-label="edit-task"
+            class="button"
+          >
+            Edit
+          </button>
+          <button
+            aria-label="delete-task"
+            class="button"
+          >
+            Delete
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
